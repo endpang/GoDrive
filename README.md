@@ -16,6 +16,12 @@ V2.0 (TO DO LIST) 预计 4月中上旬发布
 * 3,支持手机云控制(飞书控制,web控制)
 * 4,AI自然语言控制.
 
+## 功能演示
+
+### 六步诊断流程演示
+
+<video src="https://github.com/endpang/GoDrive/releases/download/%E8%A7%86%E9%A2%91/1.mp4" controls width="100%"></video>
+
 ## 功能特性
 
 ### 核心功能：六步诊断流程
