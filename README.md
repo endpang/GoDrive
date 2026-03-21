@@ -20,7 +20,7 @@ V2.0 (TO DO LIST) 预计 4月中上旬发布
 
 ### 六步诊断流程演示
 
-<video src="https://github.com/endpang/GoDrive/releases/download/%E8%A7%86%E9%A2%91/1.mp4" controls width="100%"></video>
+<video src="assets/demo.mp4" controls width="100%"></video>
 
 ## 功能特性
 
