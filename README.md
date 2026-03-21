@@ -10,7 +10,7 @@ v1.0
 * 固件:  https://github.com/endpang/GoDrive/releases/download/%E5%9B%BA%E4%BB%B6/TEST.hex 
 * 协议:  MT_Protocol_v3.2_GoDrive_完整说明.md
 
-V2.0 (TO DO LIST) 预计 4月上旬发布
+V2.0 (TO DO LIST) 预计 4月中上旬发布
 * 1,支持Odrive CAN协议
 * 2,支持多轴控制
 * 3,支持手机云控制(飞书控制,web控制)
