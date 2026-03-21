@@ -1,0 +1,15 @@
+# GoDrive 依赖列表
+# Python 3.10+
+
+# GUI框架
+PyQt6>=6.4.0
+
+# 串口通信
+pyserial>=3.5
+
+# 数据处理和图表（预留，Phase 2使用）
+pyqtgraph>=0.13.0
+numpy>=1.24.0
+
+# 打包工具（开发依赖）
+pyinstaller>=5.0
