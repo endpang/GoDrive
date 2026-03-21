@@ -29,7 +29,7 @@ class MainWindow(QMainWindow):
 
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("GoDrive - 电机诊断工具")
+        self.setWindowTitle("GoDrive - V1.0  综合电机管理工具 ( 有问题联系微信 endpang)")
         self.setMinimumSize(1000, 800)
 
         # 串口工作线程
@@ -437,6 +437,7 @@ class MainWindow(QMainWindow):
             self,
             "关于 GoDrive",
             "<h2>GoDrive v1.0</h2>"
+            "<p>作者微信 endpang</p>"
             "<p>电机诊断工具 - 六步诊断流程</p>"
             "<p>基于 MT Protocol v3.2</p>"
             "<p><br>功能:</p>"
