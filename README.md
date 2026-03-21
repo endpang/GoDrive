@@ -19,7 +19,9 @@ V2.0 (TO DO LIST) 预计 4月中上旬发布
 ## 功能演示
 
 ### 六步诊断流程演示
- ![六步诊断流程演示](https://github.com/endpang/GoDrive/releases/download/%E8%A7%86%E9%A2%91/1.mp4)
+ [![六步诊断流程演示](https://img.shields.io/badge/Bilibili-GoDrive_V1.0_演示-00A1D6?logo=bilibili&logoColor=white)](https://b23.tv/Px1fEf6)
+
+📺 **点击上方链接或访问**: https://b23.tv/Px1fEf6
 
 ## 功能特性
 
